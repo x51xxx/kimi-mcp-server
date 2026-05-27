@@ -25,6 +25,7 @@ versioning follows [SemVer](https://semver.org/spec/v2.0.0.html).
 
 - New shared infra: `~/.kimi-mcp/` becomes the home for cross-tool persistent state (`bg/`, `delegations/`).
 - Tool registry grew from 9 to 13 entries (`bg-kimi`, `plan-kimi`, `digest-kimi`, `delegate-kimi` added).
+- Added `server.json` for [MCP Registry](https://registry.modelcontextprotocol.io) submission (schema 2025-12-11). Validated with `mcp-publisher validate`.
 
 ## [0.2.0] - 2026-05-26
 

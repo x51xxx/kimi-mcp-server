@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.x51xxx/kimi-mcp-server",
+  "description": "MCP server bridging AI assistants to Moonshot AI Kimi Code CLI for code analysis and review",
+  "title": "Kimi MCP Server",
+  "repository": {
+    "url": "https://github.com/x51xxx/kimi-mcp-server",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "websiteUrl": "https://github.com/x51xxx/kimi-mcp-server#readme",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@trishchuk/kimi-mcp-server",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KIMI_MCP_CWD",
+          "description": "Override working directory for all tool calls",
+          "format": "string"
+        },
+        {
+          "name": "KIMI_SESSION_TTL_MS",
+          "description": "Session time-to-live in milliseconds (default: 86400000 = 24h)",
+          "format": "string",
+          "default": "86400000"
+        },
+        {
+          "name": "KIMI_MAX_SESSIONS",
+          "description": "Maximum concurrent sessions (default: 50)",
+          "format": "string",
+          "default": "50"
+        },
+        {
+          "name": "MOONSHOT_API_KEY",
+          "description": "Forwarded to Kimi CLI for unattended auth. Leave unset to use OAuth (run `kimi /login` once).",
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
